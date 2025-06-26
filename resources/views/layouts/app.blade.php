@@ -5,8 +5,8 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="jadeite">
+    <meta name="author" content="code innovatica">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
@@ -20,13 +20,6 @@
     <link rel="stylesheet" href="assets/css/templatemo-space-dynamic.css">
     <link rel="stylesheet" href="assets/css/animated.css">
     <link rel="stylesheet" href="assets/css/owl.css">
-    <!--
-
-    TemplateMo 562 Space Dynamic
-
-    https://templatemo.com/tm-562-space-dynamic
-
-    -->
 </head>
 
 <body>
@@ -51,8 +44,8 @@
             <div class="col-12">
                 <nav class="main-nav">
                     <!-- ***** Logo Start ***** -->
-                    <a href="index.html" class="logo">
-                        <h4>Spac<span>Dyna</span></h4>
+                    <a href="/" class="logo">
+                        <h4>Jadeite<span>Africa</span></h4>
                     </a>
                     <!-- ***** Logo End ***** -->
                     <!-- ***** Menu Start ***** -->
@@ -82,9 +75,9 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.25s">
-                <p>© Copyright 2021 Space Dynamic Co. All Rights Reserved.
+                <p>© Copyright <script>document.write(new Date().getFullYear());</script> Jadeite Africa.
 
-                    <br>Design: <a rel="nofollow" href="https://templatemo.com">TemplateMo</a></p>
+                    <br>Powered By: <a rel="nofollow" href="https://codeinnovatica.in">Code Innovatica</a></p>
             </div>
         </div>
     </div>
@@ -96,6 +89,7 @@
 <script src="assets/js/animation.js"></script>
 <script src="assets/js/imagesloaded.js"></script>
 <script src="assets/js/templatemo-custom.js"></script>
+<script src="https://cdn.tailwindcss.com"></script>
 
 </body>
 </html>
