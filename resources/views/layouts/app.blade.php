@@ -51,8 +51,12 @@
                     <!-- ***** Logo End ***** -->
                     <!-- ***** Menu Start ***** -->
                     <ul class="nav">
-                        <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
-                        <li class="scroll-to-section"><a href="#about">About Us</a></li>
+                        <li class="scroll-to-section">
+                            <a href="{{ route('home') }}" class="{{ request()->routeIs('home*') ? 'active' : '' }}">Home</a>
+                        </li>
+                        <li class="scroll-to-section">
+                            <a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a>
+                        </li>
                         <li class="scroll-to-section"><a href="#services">Services</a></li>
                         <li class="scroll-to-section"><a href="#blog">Blog</a></li>
                         <li class="scroll-to-section"><div class="main-red-button"><a href="#contact">Contact Now</a></div></li>
@@ -94,8 +98,8 @@
                 <div>
                     <h4 class="font-semibold mb-3">Company</h4>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="/" class="hover:underline">Home</a></li>
-                        <li><a href="#about" class="hover:underline">About Us</a></li>
+                        <li><a href="{{ route('home') }}" class="hover:underline">Home</a></li>
+                        <li><a href="{{ route ('about') }}" class="hover:underline">About Us</a></li>
                         <li><a href="#services" class="hover:underline">Our Services</a></li>
                         <li><a href="#contact" class="hover:underline">Contact</a></li>
                     </ul>
@@ -103,8 +107,8 @@
                 <div>
                     <h4 class="font-semibold mb-3">Legal</h4>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="/privacy-policy" class="hover:underline">Privacy Policy</a></li>
-                        <li><a href="/terms-of-service" class="hover:underline">Terms of Service</a></li>
+                        <li><a href="{{ route ('privacy-policy') }}" class="hover:underline">Privacy Policy</a></li>
+                        <li><a href="{{ route ('terms-of-service') }}" class="hover:underline">Terms of Service</a></li>
                     </ul>
                 </div>
             </div>

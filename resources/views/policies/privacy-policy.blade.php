@@ -6,7 +6,7 @@
         <!-- Page Title -->
         <div class="page-title dark-background" data-aos="fade">
             <div class="container">
-                <center><h1>Current as of <b style="color: #105e2d;">{{ $privacyPolicy->current_as_of }}</h1></center><br >
+                <center><h1>Current as of <b style="color: #105e2d;">{{ $privacyPolicy->current_as_of }}</b></h1></center><br >
             </div>
         </div><!-- End Page Title -->
 

@@ -1,11 +1,15 @@
 <?php
 
+use App\Http\Controllers\Client\AboutController;
 use App\Http\Controllers\Client\PoliciesController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('index');
-});
+//Home
+Route::get('/', [\App\Http\Controllers\Client\HomeController::class, 'getHome'])->name('home');
 
+//Policies
 Route::get('privacy-policy', [PoliciesController::class, 'getPrivacyPolicy'])->name('privacy-policy');
 Route::get('terms-of-service', [PoliciesController::class, 'getTermsOfService'])->name('terms-of-service');
+
+//About us
+Route::get('about', [AboutController::class, 'getAbout'])->name('about');
