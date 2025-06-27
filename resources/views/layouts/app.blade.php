@@ -46,7 +46,7 @@
                 <nav class="main-nav">
                     <!-- ***** Logo Start ***** -->
                     <a href="/" class="logo">
-                        <h4>Jadeite<span>Africa</span></h4>
+                        <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-14 w-auto mb-4">
                     </a>
                     <!-- ***** Logo End ***** -->
                     <!-- ***** Menu Start ***** -->
@@ -54,9 +54,7 @@
                         <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
                         <li class="scroll-to-section"><a href="#about">About Us</a></li>
                         <li class="scroll-to-section"><a href="#services">Services</a></li>
-                        <li class="scroll-to-section"><a href="#portfolio">Portfolio</a></li>
                         <li class="scroll-to-section"><a href="#blog">Blog</a></li>
-                        <li class="scroll-to-section"><a href="#contact">Message Us</a></li>
                         <li class="scroll-to-section"><div class="main-red-button"><a href="#contact">Contact Now</a></div></li>
                     </ul>
                     <a class='menu-trigger'>
@@ -78,7 +76,7 @@
 
             <!-- Company Info -->
             <div class="md:w-1/3 text-left">
-                <img src="/assets/images/logo.png" alt="Jadeite Africa LLC" class="h-12 w-auto mb-4">
+                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-12 w-auto mb-4">
 
                 <p class="text-sm leading-relaxed">
                     Jadeite Africa provides smart, sustainable facility management solutions, empowering businesses with seamless operations, maintenance, and project execution.

@@ -1,4 +1,4 @@
-/* 
+/*
 
 TemplateMo 562 Space Dynamic
 
@@ -23,16 +23,16 @@ Table of contents
 12. portfolio
 
 --------------------------------------------- */
-/* 
+/*
 ---------------------------------------------
 font & reset css
---------------------------------------------- 
+---------------------------------------------
 */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
-/* 
+/*
 ---------------------------------------------
 reset
---------------------------------------------- 
+---------------------------------------------
 */
 html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, div
 pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q,
@@ -135,10 +135,10 @@ img {
   overflow: hidden;
 }
 
-/* 
+/*
 ---------------------------------------------
 global styles
---------------------------------------------- 
+---------------------------------------------
 */
 html,
 body {
@@ -152,7 +152,7 @@ body {
 }
 
 ::-moz-selection {
-  background: #03a4ed;
+  background: #105e2d;
   color: #fff;
 }
 
@@ -189,16 +189,16 @@ body {
 
 .section-heading h2 em {
   font-style: normal;
-  color: #03a4ed;
+  color: #946e22;
 }
 
 .section-heading h2 span {
-  color: #fe3f40;
+  color: #105e2d;
 }
 
 .main-blue-button a {
   display: inline-block;
-  background-color: #03a4ed;
+  background-color: #105e2d;
   font-size: 15px;
   font-weight: 400;
   color: #fff;
@@ -210,7 +210,7 @@ body {
 
 .main-red-button a {
   display: inline-block;
-  background-color: #fe3f40;
+  background-color: #105e2d;
   font-size: 15px;
   font-weight: 400;
   color: #fff;
@@ -232,10 +232,10 @@ body {
   letter-spacing: 0.25px;
 }
 
-/* 
+/*
 ---------------------------------------------
 header
---------------------------------------------- 
+---------------------------------------------
 */
 
 .background-header {
@@ -376,7 +376,7 @@ header
 
 .header-area .main-nav .nav li:hover a,
 .header-area .main-nav .nav li a.active {
-  color: #fe3f40!important;
+  color: #105e2d!important;
 }
 
 .background-header .main-nav .nav li:hover a,
@@ -723,10 +723,10 @@ header
   }
 }
 
-/* 
+/*
 ---------------------------------------------
 preloader
---------------------------------------------- 
+---------------------------------------------
 */
 
 .js-preloader {
@@ -825,10 +825,10 @@ preloader
 
 
 
-/* 
+/*
 ---------------------------------------------
 Banner Style
---------------------------------------------- 
+---------------------------------------------
 */
 
 .main-banner {
@@ -869,7 +869,7 @@ Banner Style
 .main-banner .left-content h6 {
   text-transform: uppercase;
   font-size: 18px;
-  color: #fe3f40;
+  color: #105e2d;
   margin-bottom: 15px;
 }
 
@@ -881,12 +881,12 @@ Banner Style
 }
 
 .main-banner .left-content h2 em {
-  color: #03a4ed;
+  color: #105e2d;
   font-style: normal;
 }
 
 .main-banner .left-content h2 span {
-  color: #fe3f40;
+  color: #946e22;
 }
 
 .main-banner .left-content p {
@@ -900,27 +900,30 @@ Banner Style
   position: relative;
 }
 
-.main-banner .left-content form button {
-  position: absolute;
-  right: 10px;
-  top: 10px;
-  display: inline-block;
-  background-color: #fff;
-  font-size: 15px;
-  font-weight: 500;
-  color: #fe3f40;
-  text-transform: capitalize;
-  padding: 12px 25px;
-  border-radius: 23px;
-  letter-spacing: 0.25px;
-  outline: none;
-  border: none;
+/* This will apply to any <a> tag that has the class 'main-button' */
+.main-button {
+    width: 300px;
+    height: 66px;
+    background-color: #105e2d;
+    border-radius: 33px;
+    border: none; /* Changed from border:none; for consistency with button styles */
+    outline: none;
+    padding: 0px 25px;
+    color: #fff;
+    letter-spacing: 0.25px;
+    font-size: 15px;
+    font-weight: 300;
+    /* Add display: inline-block to allow width/height to apply to <a> */
+    display: inline-block;
+    text-align: center; /* Center the text inside the button */
+    line-height: 66px; /* Vertically align text for height */
+    text-decoration: none; /* Remove default underline from anchor tag */
 }
 
 .main-banner .left-content form input {
   width: 470px;
   height: 66px;
-  background-color: #03a4ed;
+  background-color: #105e2d;
   border-radius: 33px;
   border: none;
   outline: none;
@@ -937,10 +940,10 @@ Banner Style
 
 
 
-/* 
+/*
 ---------------------------------------------
 About Us Style
---------------------------------------------- 
+---------------------------------------------
 */
 
 #about {
@@ -984,10 +987,10 @@ About Us Style
 }
 
 
-/* 
+/*
 ---------------------------------------------
 Services Style
---------------------------------------------- 
+---------------------------------------------
 */
 
 .our-services {
@@ -1073,10 +1076,10 @@ Services Style
 }
 
 
-/* 
+/*
 ---------------------------------------------
 Portfolio
---------------------------------------------- 
+---------------------------------------------
 */
 
 .our-portfolio {
@@ -1162,10 +1165,10 @@ Portfolio
 }
 
 
-/* 
+/*
 ---------------------------------------------
 Blog
---------------------------------------------- 
+---------------------------------------------
 */
 
 .our-blog {
@@ -1281,10 +1284,10 @@ Blog
 }
 
 
-/* 
+/*
 ---------------------------------------------
 contact
---------------------------------------------- 
+---------------------------------------------
 */
 
 .contact-us {
@@ -1324,7 +1327,7 @@ contact
   line-height: 46px;
   background-color: #fff;
   border-radius: 50%;
-  color: #ff3b2c;
+  color: #105e2d;
   font-size: 22px;
   margin-left: 30px;
   margin-right: 15px;
@@ -1343,7 +1346,7 @@ form#contact .contact-dec {
 }
 
 form#contact .contact-dec img {
-  max-width: 178px;
+  max-width: 250px;
 }
 
 form#contact {
@@ -1358,7 +1361,7 @@ form#contact input {
   width: 100%;
   height: 46px;
   border-radius: 33px;
-  background-color: #d1f3ff;
+  background-color: #cce5d4;
   border: none;
   outline: none;
   font-size: 15px;
@@ -1380,7 +1383,7 @@ form#contact textarea {
   min-height: 140px;
   height: 140px;
   border-radius: 20px;
-  background-color: #d1f3ff;
+  background-color: #cce5d4;
   border: none;
   outline: none;
   font-size: 15px;
@@ -1396,7 +1399,7 @@ form#contact textarea::placeholder {
 
 form#contact button {
   display: inline-block;
-  background-color: #03a4ed;
+  background-color: #105e2d;
   font-size: 15px;
   font-weight: 400;
   color: #fff;
@@ -1414,10 +1417,10 @@ form#contact button:hover {
 }
 
 
-/* 
+/*
 ---------------------------------------------
 Footer Style
---------------------------------------------- 
+---------------------------------------------
 */
 
 footer p {
@@ -1429,10 +1432,10 @@ footer p a {
   color: #fe3f40;
 }
 
-/* 
+/*
 ---------------------------------------------
 responsive
---------------------------------------------- 
+---------------------------------------------
 */
 
 @media (max-width: 1645px) {

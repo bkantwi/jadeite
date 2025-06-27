@@ -12,19 +12,18 @@
                                 <h6>Welcome to Jadeite Africa</h6>
                                 <h2>Your Partner in <em>Comprehensive</em> &amp; <span>Efficient</span> Facility Management</h2>
                                 <p>At Jadeite Africa, we ensure your buildings run efficiently and effectively. From maintenance and operations to sustainability and project management — we’re your trusted partner in facility solutions.</p>
-                                <form id="search" action="#" method="GET">
+                                <form id="search">
                                     <fieldset>
-                                        <input type="address" name="location" class="text" placeholder="Search availability in your area." autocomplete="on" required>
-                                    </fieldset>
-                                    <fieldset>
-                                        <button type="submit" class="main-button">Search Location</button>
+                                        <!-- The button element is removed. -->
+                                        <!-- The 'main-button' class is applied directly to the anchor tag. -->
+                                        <a href="#contact" class="main-button">Get in touch</a>
                                     </fieldset>
                                 </form>
                             </div>
                         </div>
                         <div class="col-lg-6">
                             <div class="right-image wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.5s">
-                                <img src="assets/images/banner-right-image.jpg" alt="Facility Management" class="w-full h-auto object-cover rounded-3xl">
+                                <img src="assets/images/landing_page.png" alt="Facility Management" class="w-full h-auto object-cover rounded-3xl">
                             </div>
                         </div>
                     </div>
@@ -171,7 +170,7 @@
                             </div>
                         </div>
                         <div class="contact-dec">
-                            <img src="assets/images/contact-decoration.png" alt="">
+                            <img src="assets/images/contact-decoration.png" alt="contact">
                         </div>
                     </form>
                 </div>
