@@ -57,7 +57,6 @@
                         <li class="scroll-to-section">
                             <a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a>
                         </li>
-                        <li class="scroll-to-section"><a href="#services">Services</a></li>
                         <li class="scroll-to-section"><a href="#blog">Blog</a></li>
                         <li class="scroll-to-section"><div class="main-red-button"><a href="#contact">Contact Now</a></div></li>
                     </ul>

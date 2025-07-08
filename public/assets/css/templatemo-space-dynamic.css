@@ -796,7 +796,7 @@ preloader
     height: 16px;
     top: 12px;
     left: 15px;
-    background: #fe3f40;
+    background: #105e2d;
     border-radius: 50%;
     -webkit-transform: translateX(0);
     transform: translateX(0);
@@ -819,7 +819,7 @@ preloader
     width: 16px;
     height: 16px;
     margin-left: 16px;
-    background: #fe3f40;
+    background: #105e2d;
     border-radius: 50%;
 }
 
@@ -939,7 +939,6 @@ Banner Style
 }
 
 
-
 /*
 ---------------------------------------------
 About Us Style
@@ -947,43 +946,43 @@ About Us Style
 */
 
 #about {
-  margin-top: 120px;
+    margin-top: 120px;
 }
 
 .about-us {
-  background-image: url(../images/about-bg.png);
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
-  padding: 140px 0px 120px 0px;
+    background-image: url(../images/about-bg.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 140px 0px 120px 0px;
 }
 
 .about-us .left-image {
-  margin-right: 45px;
+    margin-right: 45px;
 }
 
 .about-us .services .item {
-  margin-bottom: 30px;
+    margin-bottom: 30px;
 }
 
 .about-us .services .item .icon {
-  float: left;
-  margin-right: 25px;
+    float: left;
+    margin-right: 25px;
 }
 
 .about-us .services .item .icon img {
-  max-width: 70px;
+    max-width: 70px;
 }
 
 .about-us .services .item h4 {
-  color: #fff;
-  font-size: 20px;
-  font-weight: 700;
-  margin-bottom: 12px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
 
 .about-us .services .item p {
-  color: #fff;
+    color: #fff;
 }
 
 
@@ -1398,23 +1397,23 @@ form#contact textarea::placeholder {
 }
 
 form#contact button {
-  display: inline-block;
-  background-color: #105e2d;
-  font-size: 15px;
-  font-weight: 400;
-  color: #fff;
-  text-transform: capitalize;
-  padding: 12px 25px;
-  border-radius: 23px;
-  letter-spacing: 0.25px;
-  border: none;
-  outline: none;
-  transition: all .3s;
+    display: inline-block;
+    background-color: #105e2d;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    text-transform: capitalize;
+    border-radius: 12px; /* Reduced from 23px */
+    letter-spacing: 0.5px;
+    border: none;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+    width: 100%; /* Optional: make it span full width of the form field */
 }
 
 form#contact button:hover {
-  background-color: #fe3f40;
-}
+    background-color: #0d4c24; /* Darker green instead of red */
+
 
 
 /*
