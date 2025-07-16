@@ -2,21 +2,43 @@
 <html lang="en">
 
 <head>
-
+    <!-- Meta Basics -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="jadeite">
-    <meta name="author" content="code innovatica">
+
+    <!-- Primary Meta Tags -->
+    <title>Jadeite Africa | Smart & Sustainable Facility Management Solutions</title>
+    <meta name="title" content="Jadeite Africa | Smart & Sustainable Facility Management Solutions">
+    <meta name="description" content="Jadeite Africa provides innovative and eco-friendly facility management, maintenance, and project execution services for businesses across Africa.">
+    <meta name="keywords" content="facility management, maintenance, sustainable solutions, operations support, Jadeite Africa, project execution, business support Ghana, eco-friendly services">
+    <meta name="author" content="Code Innovatica">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jadeiteafrica.com/">
+    <meta property="og:title" content="Jadeite Africa | Smart & Sustainable Facility Management Solutions">
+    <meta property="og:description" content="Transform your business operations with Jadeite’s eco-conscious and tech-driven facility management services across Africa.">
+    <meta property="og:image" content="https://jadeiteafrica.com/assets/images/og-image.jpg">
+
+    <!-- Twitter Meta -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://jadeiteafrica.com/">
+    <meta name="twitter:title" content="Jadeite Africa | Smart & Sustainable Facility Management Solutions">
+    <meta name="twitter:description" content="Facility management made smart and sustainable. Partner with Jadeite Africa to future-proof your operations.">
+    <meta name="twitter:image" content="https://jadeiteafrica.com/assets/images/twitter-card.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <title>Jadeite</title>
-
-    <!-- Bootstrap core CSS -->
+    <!-- Bootstrap CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Additional CSS Files -->
+    <!-- Additional Styles -->
     <link rel="stylesheet" href="assets/css/fontawesome.css">
     <link rel="stylesheet" href="assets/css/templatemo-space-dynamic.css">
     <link rel="stylesheet" href="assets/css/animated.css">
