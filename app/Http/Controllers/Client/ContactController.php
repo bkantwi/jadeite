@@ -19,7 +19,6 @@ class ContactController extends Controller
 
     public function sendMail(Request $request)
     {
-
         $validated = $request->validate([
             'first_name' => 'required|string',
             'last_name' => 'required|string',
@@ -32,9 +31,16 @@ class ContactController extends Controller
             'message' => 'required|string',
         ]);
 
-        try {
+        // Create custom logger instance
+        $log = \Log::build([
+            'driver' => 'single',
+            'path' => storage_path('logs/contacts.log'),
+        ]);
 
-            Contact::create([
+        try {
+            $log->info('Contact form submitted.', ['data' => $validated]);
+
+            $contact = Contact::create([
                 'first_name' => $validated['first_name'],
                 'last_name' => $validated['last_name'],
                 'email' => $validated['email'],
@@ -46,12 +52,21 @@ class ContactController extends Controller
                 'message' => $validated['message'],
             ]);
 
+            $log->info('Contact saved to database.', ['contact_id' => $contact->id]);
+
             // Send mail
             Mail::to(env('ADMIN_EMAIL'))->send(new ContactMail($validated));
+            $log->info('Contact email sent to admin.', ['admin_email' => env('ADMIN_EMAIL')]);
 
             return redirect()->back()->with('success', 'Your message has been sent successfully!');
 
         } catch (\Exception $e) {
+            $log->error('Contact form submission failed.', [
+                'error' => $e->getMessage(),
+                'file'  => $e->getFile(),
+                'line'  => $e->getLine(),
+            ]);
+
             return redirect()->back()->with('error', 'Failed to send your message. Please try again later.');
         }
     }
