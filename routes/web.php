@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Client\AboutController;
+use App\Http\Controllers\Client\ContactController;
 use App\Http\Controllers\Client\PoliciesController;
 use Illuminate\Support\Facades\Route;
 
@@ -13,3 +14,6 @@ Route::get('terms-of-service', [PoliciesController::class, 'getTermsOfService'])
 
 //About us
 Route::get('about', [AboutController::class, 'getAbout'])->name('about');
+
+//Contact
+Route::get('contact', [ContactController::class, 'getContact'])->name('contact');
