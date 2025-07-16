@@ -7,7 +7,7 @@
     /*First Section*/
     .about-section {
         padding: 100px 0;
-        background-color: #f5f5f5;
+        background-color: #0c4128;
     }
 
     .about-content {
@@ -19,7 +19,7 @@
     .about-label {
         text-transform: uppercase;
         font-size: 14px;
-        color: #888;
+        color: #cde3d4;
         font-weight: 600;
         display: block;
         margin-bottom: 15px;
@@ -28,14 +28,14 @@
     .about-heading {
         font-size: 42px;
         font-weight: 800;
-        color: #111;
+        color: #ffffff;
         line-height: 1.3;
         margin-bottom: 25px;
     }
 
     .about-description {
         font-size: 17px;
-        color: #555;
+        color: #ffffff;
         line-height: 1.8;
     }
 
@@ -104,18 +104,18 @@
     /*Start of third section*/
     .values-section {
         padding: 100px 0;
-        background-color: #fafafa;
+        background-color: #946e22;
     }
 
     .values-title {
         font-size: 32px;
         font-weight: 700;
-        color: #111;
+        color: #ffffff;
     }
 
     .values-subtitle {
         font-size: 16px;
-        color: #555;
+        color: #eeeeff;
         max-width: 700px;
         margin: 0 auto;
     }

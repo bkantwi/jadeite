@@ -135,7 +135,7 @@
                         <h2>Get In Touch With Jadeite Africa</h2>
                         <p>Have a question or need our services? Reach out and let’s get started.</p>
                         <div class="phone-info">
-                            <h4>Call Us: <span><i class="fa fa-phone"></i> <a href="tel:0209328348">0209328348</a></span></h4>
+                            <h4>Call Us: <span><i class="fa fa-phone"></i> <a href="tel:0209328348">0209328348</a> / <a href="tel:0209328348">0257885778</a></span></h4>
                             <h4>Email: <span><i class="fa fa-envelope"></i> <a href="mailto:jadeiteafricaofficial@gmail.com">jadeiteafricaofficial@gmail.com</a></span></h4>
                         </div>
                     </div>

@@ -75,28 +75,20 @@
 
 <footer class="bg-gray-50 text-gray-800 py-10 border-t">
     <div class="container mx-auto px-4">
-        <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-8">
-
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
             <!-- Company Info -->
-            <div class="md:w-1/3 text-left">
-                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-12 w-auto mb-4">
-
+            <div>
+                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-20 w-25 mb-12">
                 <p class="text-sm leading-relaxed">
-                    Jadeite Africa provides smart, sustainable facility management solutions, empowering businesses with seamless operations, maintenance, and project execution.
+                    17 Sapele Loop, Kokomlemle, <br>Accra - Ghana.
                 </p>
-
-                <div class="flex justify-start gap-4 mt-4 text-xl">
-                    <a href="#"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                </div>
             </div>
 
             <!-- Navigation Links -->
-            <div class="md:w-1/3 flex justify-around">
+            <div class="flex justify-between md:justify-around">
                 <div>
-                    <h4 class="font-semibold mb-3">Company</h4>
-                    <ul class="space-y-2 text-sm">
+                    <h4 class="font-semibold mb-2">Company</h4>
+                    <ul class="space-y-1 text-sm">
                         <li><a href="{{ route('home') }}" class="hover:underline">Home</a></li>
                         <li><a href="{{ route ('about') }}" class="hover:underline">About Us</a></li>
                         <li><a href="#services" class="hover:underline">Our Services</a></li>
@@ -104,8 +96,8 @@
                     </ul>
                 </div>
                 <div>
-                    <h4 class="font-semibold mb-3">Legal</h4>
-                    <ul class="space-y-2 text-sm">
+                    <h4 class="font-semibold mb-2">Legal</h4>
+                    <ul class="space-y-1 text-sm">
                         <li><a href="{{ route ('privacy-policy') }}" class="hover:underline">Privacy Policy</a></li>
                         <li><a href="{{ route ('terms-of-service') }}" class="hover:underline">Terms of Service</a></li>
                     </ul>
@@ -113,25 +105,25 @@
             </div>
 
             <!-- Contact Info -->
-            <div class="md:w-1/3 text-left">
-                <h4 class="font-semibold mb-3">Contact</h4>
-                <ul class="space-y-2 text-sm">
+            <div>
+                <h4 class="font-semibold mb-2">Contact</h4>
+                <ul class="space-y-1 text-sm">
                     <li><a class="hover:underline"><i class="fas fa-envelope mr-2"></i> jadeiteafricaofficial@gmail.com</a></li>
                     <li><a class="hover:underline"><i class="fas fa-phone mr-2"></i> +233 20 932 8348</a></li>
+                    <li><a class="hover:underline"><i class="fas fa-phone mr-2"></i> +233 25 788 5778</a></li>
                 </ul>
             </div>
-
-
         </div>
 
         <!-- Footer Bottom -->
-        <div class="row mt-4">
-            <div class="col-md-12 text-center">
-                <p class="mb-0">
-                    &copy; <script>document.write(new Date().getFullYear());</script> <strong>Jadeite Africa</strong>. All Rights Reserved.<br>
-                    Powered by <a href="https://codeinnovatica.in" class="text-decoration-none">Code Innovatica</a>
-                </p>
-            </div>
+        <div class="border-t pt-4 text-center text-sm">
+            <p class="mb-1">
+                &copy; <script>document.write(new Date().getFullYear());</script>
+                <strong>Jadeite Africa</strong>. All Rights Reserved.
+            </p>
+            <p>
+                Powered by <a href="https://codeinnovatica.in" class="text-blue-600 underline">Code Innovatica</a>
+            </p>
         </div>
     </div>
 </footer>
