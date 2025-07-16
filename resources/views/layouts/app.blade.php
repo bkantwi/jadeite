@@ -57,7 +57,9 @@
                         <li class="scroll-to-section">
                             <a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a>
                         </li>
-                        <li class="scroll-to-section"><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></li>
+{{--                        <li class="scroll-to-section"><a href="#blog">Blog</a></li>--}}
+{{--                        <li class="scroll-to-section"><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></li>--}}
+                        <li class="scroll-to-section"><div class="main-red-button"><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></div></li>
                     </ul>
                     <a class='menu-trigger'>
                         <span>Menu</span>

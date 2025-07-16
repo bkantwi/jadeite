@@ -1,181 +1,163 @@
 @extends('layouts.app')
 @section('content')
 
-    <!-- HERO SECTION -->
-    <div class="main-banner wow fadeIn" id="top" data-wow-duration="1s" data-wow-delay="0.5s">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="row">
-                        <div class="col-lg-6 align-self-center">
-                            <div class="left-content header-text wow fadeInLeft" data-wow-duration="1s" data-wow-delay="1s">
-                                <h6>Welcome to Jadeite Africa</h6>
-                                <h2>Your Partner in <em>Comprehensive</em> &amp; <span>Efficient</span> Facility Management</h2>
-                                <p>At Jadeite Africa, we ensure your buildings run efficiently and effectively. From maintenance and operations to sustainability and project management — we’re your trusted partner in facility solutions.</p>
-                                <form id="search">
-                                    <fieldset>
-                                        <!-- The button element is removed. -->
-                                        <!-- The 'main-button' class is applied directly to the anchor tag. -->
-                                        <a href="#contact" class="main-button">Get in touch</a>
-                                    </fieldset>
-                                </form>
-                            </div>
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="right-image wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.5s">
-                                <img src="assets/images/landing_page.png" alt="Facility Management" class="w-full h-auto object-cover rounded-3xl">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+{{--    --}}{{-- This section handles displaying the success or error message after form submission. --}}
+{{--    @if (session('success') || session('error'))--}}
+{{--        --}}{{----}}
+{{--            This is the snackbar element. We are now using a more explicit if/else--}}
+{{--            to set the class to 'success' or 'error'. This makes it clearer--}}
+{{--            which class is being applied based on the session data.--}}
+{{--        --}}
+{{--        <div id="snackbar" class="@if(session('success')) success @else error @endif">--}}
+{{--            --}}{{-- This line displays the actual message from the session. --}}
+{{--            {{ session('success') ?? session('error') }}--}}
+{{--        </div>--}}
+{{--    @endif--}}
+<style>
+    #snackbar {
+        visibility: visible;
+        min-width: 280px;
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        background-color: #28a745; /* Green by default (success) */
+        color: #fff;
+        text-align: center;
+        border-radius: 8px;
+        padding: 16px;
+        position: fixed;
+        z-index: 9999;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 16px;
+        animation: fadein 0.5s, fadeout 0.5s 3.5s;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+    }
 
-    <!-- ABOUT SECTION -->
-    <div id="about" class="about-us section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4">
-                    <div class="left-image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
-                        <img src="assets/images/about-left-image.png" alt="Facility Expert">
-                    </div>
-                </div>
-                <div class="col-lg-8 align-self-center">
-                    <div class="services">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.3s">
-                                    <div class="icon">
-                                        <img src="assets/images/service-icon-01.png" alt="Maintenance Icon">
-                                    </div>
-                                    <div class="right-text">
-                                        <h4>Building Maintenance</h4>
-                                        <p>Plumbing, HVAC, electricals, welding, painting & more. We ensure systems run smoothly.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
-                                    <div class="icon">
-                                        <img src="assets/images/service-icon-02.png" alt="Operations Icon">
-                                    </div>
-                                    <div class="right-text">
-                                        <h4>Operations Management</h4>
-                                        <p>Security, janitorial and day-to-day facility operations handled with professionalism.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.7s">
-                                    <div class="icon">
-                                        <img src="assets/images/service-icon-03.png" alt="Sustainability Icon">
-                                    </div>
-                                    <div class="right-text">
-                                        <h4>Sustainability Solutions</h4>
-                                        <p>Energy efficiency, fumigation, waste management & eco-friendly facility strategies.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">
-                                    <div class="icon">
-                                        <img src="assets/images/service-icon-04.png" alt="Project Management Icon">
-                                    </div>
-                                    <div class="right-text">
-                                        <h4>Project Management</h4>
-                                        <p>We oversee construction, renovations, and capital projects from start to finish.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    /* Override color for error */
+    #snackbar.error {
+        background-color: #dc3545;
+    }
 
-    <!-- INDUSTRIES SECTION -->
-    <div id="services" class="our-services section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 align-self-center wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.2s">
-                    <div class="left-image">
-                        <img src="assets/images/services-left-image.png" alt="Industries Served">
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.2s">
-                    <div class="section-heading">
-                        <h2>Industries <em>We Serve</em> &amp; Why <span>Clients Trust Us</span></h2>
-                        <ul>
-                            <li><strong>Commercial:</strong> Offices, retail & co-working spaces</li>
-                            <li><strong>Industrial:</strong> Factories, warehouses, logistics parks</li>
-                            <li><strong>Healthcare:</strong> Clinics, hospitals & laboratories</li>
-                            <li><strong>Education:</strong> Schools, universities, campuses</li>
-                        </ul>
-                        <p><strong>Why Choose Jadeite Africa?</strong></p>
-                        <ul>
-                            <li>✔ Certified & experienced facility professionals</li>
-                            <li>✔ Customized solutions tailored to your building’s needs</li>
-                            <li>✔ Proactive problem-solving to prevent disruptions</li>
-                            <li>✔ Top-notch efficiency and customer satisfaction</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    @keyframes fadein {
+        from { bottom: 0; opacity: 0; }
+        to   { bottom: 30px; opacity: 1; }
+    }
 
-    <!-- CONTACT SECTION -->
-    <div id="contact" class="contact-us section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 align-self-center wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay="0.25s">
-                    <div class="section-heading">
-                        <h2>Get In Touch With Jadeite Africa</h2>
-                        <p>Have a question or need our services? Reach out and let’s get started.</p>
-                        <div class="phone-info">
-                            <h4>Call Us: <span><i class="fa fa-phone"></i> <a href="tel:0209328348">0209328348</a> / <a href="tel:0209328348">0257885778</a></span></h4>
-                            <h4>Email: <span><i class="fa fa-envelope"></i> <a href="mailto:jadeiteafricaofficial@gmail.com">jadeiteafricaofficial@gmail.com</a></span></h4>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInRight" data-wow-duration="0.5s" data-wow-delay="0.25s">
-                    <form id="contact" action="#" method="post">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <fieldset>
-                                    <input type="text" name="name" placeholder="Name" required>
-                                </fieldset>
+    @keyframes fadeout {
+        from { bottom: 30px; opacity: 1; }
+        to   { bottom: 0; opacity: 0; }
+    }
+
+</style>
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background" style="padding-top: 90px;">
+
+        @if (session('success') || session('error'))
+            <div id="snackbar" class="{{ session('success') ? 'success' : 'error' }}">
+                {{ session('success') ?? session('error') }}
+            </div>
+        @endif
+
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h3 class="fw-bold text-center mb-3" style="font-size: x-large">Let us know how we can help your business</h3>
+                    <p class="text-center mb-4">
+                        Please provide us with some information about yourself and your business to effectively be of service to you.
+                    </p>
+
+                    <form action="{{ route('contact.email') }}" method="POST" class="bg-white p-4 rounded shadow-sm">
+                        @csrf
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="first_name" class="form-label">First Name</label>
+                                <input type="text" name="first_name" class="form-control" placeholder="Enter your first name" required>
                             </div>
-                            <div class="col-lg-6">
-                                <fieldset>
-                                    <input type="text" name="surname" placeholder="Surname" required>
-                                </fieldset>
+
+                            <div class="col-md-6">
+                                <label for="last_name" class="form-label">Last Name</label>
+                                <input type="text" name="last_name" class="form-control" placeholder="Enter your last name" required>
                             </div>
-                            <div class="col-lg-12">
-                                <fieldset>
-                                    <input type="email" name="email" placeholder="Your Email" required>
-                                </fieldset>
+
+                            <div class="col-12">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
                             </div>
-                            <div class="col-lg-12">
-                                <fieldset>
-                                    <textarea name="message" class="form-control" placeholder="Message" required></textarea>
-                                </fieldset>
+
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Mobile Number</label>
+                                <div class="input-group">
+                                    <input type="text" name="phone" class="form-control" placeholder="+233245678901" required>
+                                </div>
                             </div>
-                            <div class="col-lg-12">
-                                <fieldset>
-                                    <button type="submit" class="main-button">Send Message</button>
-                                </fieldset>
+
+
+                            <div class="col-md-6">
+                                <label for="company_name" class="form-label">Company Name</label>
+                                <input type="text" name="company_name" class="form-control" placeholder="Enter your company name" required>
                             </div>
-                        </div>
-                        <div class="contact-dec">
-                            <img src="assets/images/contact-decoration.png" alt="contact">
+
+                            <div class="col-md-6">
+                                <label for="company_size" class="form-label">Company Size</label>
+                                <select name="company_size" class="form-select" required>
+                                    <option value="" disabled selected>Select size</option>
+                                    <option value="1-10">1 - 10</option>
+                                    <option value="11-50">11 - 50</option>
+                                    <option value="51-200">51 - 200</option>
+                                    <option value="201+">201+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="product_suite" class="form-label">What type of service are you interested in?</label>
+                                <select name="product_suite" class="form-select" required>
+                                    <option value="" disabled selected>Select service type</option>
+                                    <option value="Facility Management">Facility Management</option>
+                                    <option value="Maintenance Services">Maintenance Services</option>
+                                    <option value="Operations Support">Operations Support</option>
+                                    <option value="Project Execution">Project Execution</option>
+                                    <option value="Sustainable Solutions">Sustainable Solutions</option>
+                                    <option value="All">All of the above</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-12">
+                                <label for="plan" class="form-label">Plan</label>
+                                <select name="plan" class="form-select">
+                                    <option value="Premium" selected>Premium</option>
+                                    <option value="Standard">Standard</option>
+                                    <option value="Prestige">Prestige</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea type="text" name="message" class="form-control" placeholder="What is on your mind?" required></textarea>
+                            </div>
+
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn w-50" style="background-color: #105e2d"><span class="text text-white">Submit</span></button>
+                            </div>
                         </div>
                     </form>
                 </div>
             </div>
         </div>
-    </div>
+
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const snackbar = document.getElementById('snackbar');
+            if (snackbar) {
+                setTimeout(() => {
+                    snackbar.style.display = 'none';
+                }, 4000);
+            }
+        });
+    </script>
 
 @endsection

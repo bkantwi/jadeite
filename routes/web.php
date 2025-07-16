@@ -17,3 +17,4 @@ Route::get('about', [AboutController::class, 'getAbout'])->name('about');
 
 //Contact
 Route::get('contact', [ContactController::class, 'getContact'])->name('contact');
+Route::post('/email/send', [ContactController::class, 'sendMail'])->name('contact.email');
