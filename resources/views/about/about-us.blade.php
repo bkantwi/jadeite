@@ -163,7 +163,7 @@
     <section id="about" class="about-section">
         <div class="about-wrapper">
             <div class="about-content animate__animated animate__fadeInUp">
-                <br><br>
+                <br>
                 <small class="about-label">WHO WE ARE</small>
                 <h1 class="about-heading">
                     We’re redefining facility management in Africa with smart, sustainable solutions.
