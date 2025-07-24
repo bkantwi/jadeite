@@ -20,6 +20,17 @@
             margin-top: 0 !important;
             padding-top: 0 !important;
         }
+
+        .main-banner:after {
+            content: '';
+            background-image: url(../images/baner-dec-left.png);
+            background-repeat: no-repeat;
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 193px;
+            height: 467px;
+        }
     </style>
 
     <!-- HERO SECTION -->
