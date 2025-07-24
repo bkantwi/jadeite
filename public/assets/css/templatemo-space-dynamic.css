@@ -830,12 +830,26 @@ preloader
 Banner Style
 ---------------------------------------------
 */
+@media (max-width: 768px) {
+    .main-banner {
+        padding: 100px 0px 30px 0px;
+    }
+
+    .main-banner .left-content h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .about-us {
+        padding: 60px 0px 60px 0px;
+    }
+}
 
 .main-banner {
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-  padding: 226px 0px 120px 0px;
+  padding: 160px 0px 40px 0px;
   position: relative;
   overflow: hidden;
 }
@@ -874,7 +888,7 @@ Banner Style
 }
 
 .main-banner .left-content h2 {
-  font-size: 50px;
+  font-size: 43px;
   font-weight: 700;
   color: #2a2a2a;
   line-height: 72px;
@@ -939,35 +953,35 @@ Banner Style
 }
 
 
-/*
----------------------------------------------
-About Us Style
----------------------------------------------
-*/
+/* ===================================
+   About Us Section - REFACTORED
+   =================================== */
 
-#about {
-    margin-top: 120px;
-}
-
+/* --- Main Section Styles --- */
 .about-us {
     background-image: url(../images/about-bg.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
-    padding: 140px 0px 120px 0px;
+    /* ✅ FIX: Increased bottom padding to prevent content from overlapping the background wave */
+    padding: 100px 0px 200px 0px;
 }
 
 .about-us .left-image {
     margin-right: 45px;
 }
 
+/* --- Service Item Styles (Desktop) --- */
+/* ✨ REFACTOR: Using Flexbox instead of float for modern, consistent alignment */
 .about-us .services .item {
+    display: flex;
+    align-items: flex-start; /* Aligns icon and text to the top */
+    gap: 25px; /* Creates space between icon and text */
     margin-bottom: 30px;
 }
 
 .about-us .services .item .icon {
-    float: left;
-    margin-right: 25px;
+    flex-shrink: 0; /* Prevents icon from shrinking if text is long */
 }
 
 .about-us .services .item .icon img {
@@ -983,6 +997,49 @@ About Us Style
 
 .about-us .services .item p {
     color: #fff;
+}
+
+/* ===================================
+   Responsive Styles (Tablet & Mobile)
+   =================================== */
+@media (max-width: 768px) {
+    .about-us {
+        /* ✅ FIX: Adjusted padding for mobile, ensuring enough bottom space */
+        padding: 60px 20px 150px 20px;
+    }
+
+    .about-us .left-image {
+        margin: 0 auto 30px auto;
+        text-align: center;
+    }
+
+    .about-us .left-image img {
+        max-width: 70%;
+        height: auto;
+    }
+
+    /* ✨ NOTE: .services padding-bottom rule is removed as it's now handled by .about-us */
+
+    .about-us .services .item {
+        /* Adjust gap for smaller screens */
+        gap: 15px;
+    }
+
+    .about-us .services .item .icon img {
+        /* Smaller icons for mobile */
+        width: 50px;
+        height: 50px;
+    }
+
+    .about-us .services .item .right-text h4 {
+        font-size: 16px;
+        line-height: 1.3;
+    }
+
+    .about-us .services .item .right-text p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
 }
 
 
@@ -1288,6 +1345,59 @@ Blog
 contact
 ---------------------------------------------
 */
+@media (max-width: 768px) {
+    .contact-dec {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .contact-dec {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-us {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .contact-us .section-heading h2 {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .contact-us .section-heading p {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    .phone-info h4 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .phone-info h4 span i {
+        margin: 0 10px;
+    }
+
+    .phone-info h4 span a {
+        display: inline-block;
+        font-size: 14px;
+    }
+
+    /* Fix form layout */
+    form#contact {
+        margin-left: 0 !important;
+        padding: 30px 20px;
+    }
+
+    .contact-us .col-lg-6 {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+}
 
 .contact-us {
   padding: 160px 0px;
@@ -1414,7 +1524,7 @@ form#contact button {
 
 form#contact button:hover {
     background-color: #0d4c24; /* Darker green instead of red */
-
+}
 
 
 /*
@@ -1424,12 +1534,32 @@ Footer Style
 */
 
 footer p {
-  text-align: center;
-  margin: 30px 0px 45px 0px;
+    margin: 15px 0 25px;
+    font-size: 14px;
+    text-align: left;
 }
 
 footer p a {
-  color: #fe3f40;
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    footer .grid {
+        text-align: left;
+    }
+
+    footer .grid > div {
+        margin-bottom: 20px;
+    }
+
+    footer .grid ul {
+        padding-left: 0;
+    }
+
+    footer .grid img {
+        margin-bottom: 10px;
+    }
 }
 
 /*
@@ -1461,9 +1591,7 @@ responsive
   .main-banner .left-content form input {
     width: 100%!important;
   }
-  #about {
-    margin-top: 0px;
-  }
+
   .about-us {
     position: relative;
     background-image: none;

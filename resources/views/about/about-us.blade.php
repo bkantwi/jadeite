@@ -8,6 +8,7 @@
     .about-section {
         padding: 100px 0;
         background-color: #0c4128;
+        padding-left: 15px;
     }
 
     .about-content {
@@ -162,6 +163,7 @@
     <section id="about" class="about-section">
         <div class="about-wrapper">
             <div class="about-content animate__animated animate__fadeInUp">
+                <br><br>
                 <small class="about-label">WHO WE ARE</small>
                 <h1 class="about-heading">
                     We’re redefining facility management in Africa with smart, sustainable solutions.
@@ -204,7 +206,7 @@
             <div class="text-center mb-5">
                 <h2 class="values-title">Our Values.</h2>
                 <p class="values-subtitle">
-                    Our core values shape every service we deliver — guiding how we operate, serve, and grow at Jadeite Africa.
+                    Our core values shape every service we deliver guiding how we operate, serve, and grow at Jadeite Africa.
                 </p>
             </div>
 

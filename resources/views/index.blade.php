@@ -51,7 +51,7 @@
                                     </div>
                                     <div class="right-text">
                                         <h4>Building Maintenance</h4>
-                                        <p>Plumbing, HVAC, electricals, welding, painting & more. We ensure systems run smoothly.</p>
+                                        <p>Plumbing, HVAC, electricals, welding, painting & more.</p>
                                     </div>
                                 </div>
                             </div>
@@ -62,7 +62,7 @@
                                     </div>
                                     <div class="right-text">
                                         <h4>Operations Management</h4>
-                                        <p>Security, janitorial and day-to-day facility operations handled with professionalism.</p>
+                                        <p>Security, janitorial and day-to-day facility operations.</p>
                                     </div>
                                 </div>
                             </div>
@@ -73,19 +73,24 @@
                                     </div>
                                     <div class="right-text">
                                         <h4>Sustainability Solutions</h4>
-                                        <p>Energy efficiency, fumigation, waste management & eco-friendly facility strategies.</p>
+                                        <p>Energy efficiency, fumigation, waste management & eco-friendly strategies.</p>
                                     </div>
                                 </div>
                             </div>
+{{--                            <div class="col-lg-6">--}}
+{{--                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">--}}
+{{--                                    <div class="icon">--}}
+{{--                                        <img src="assets/images/service-icon-04.png" alt="Project Management Icon">--}}
+{{--                                    </div>--}}
+{{--                                    <div class="right-text">--}}
+{{--                                        <h4>Project Management</h4>--}}
+{{--                                        <p>We oversee construction, renovations, and capital projects from start to finish.</p>--}}
+{{--                                    </div>--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
                             <div class="col-lg-6">
                                 <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">
-                                    <div class="icon">
-                                        <img src="assets/images/service-icon-04.png" alt="Project Management Icon">
-                                    </div>
-                                    <div class="right-text">
-                                        <h4>Project Management</h4>
-                                        <p>We oversee construction, renovations, and capital projects from start to finish.</p>
-                                    </div>
+                                    <p></p>
                                 </div>
                             </div>
                         </div>
@@ -143,12 +148,12 @@
                 <div class="col-lg-6 wow fadeInRight" data-wow-duration="0.5s" data-wow-delay="0.25s">
                     <form id="contact" action="#" method="post">
                         <div class="row">
-                            <div class="col-lg-6">
+                            <div class="col-lg-12">
                                 <fieldset>
-                                    <input type="text" name="name" placeholder="Name" required>
+                                    <input type="text" name="name" placeholder="First Name" required>
                                 </fieldset>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-lg-12">
                                 <fieldset>
                                     <input type="text" name="surname" placeholder="Surname" required>
                                 </fieldset>

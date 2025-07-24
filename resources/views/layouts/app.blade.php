@@ -98,10 +98,10 @@
 
 <footer class="bg-gray-50 text-gray-800 py-10 border-t">
     <div class="container mx-auto px-4">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
             <!-- Company Info -->
             <div>
-                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-20 w-25 mb-12">
+                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-16 w-auto mb-6">
                 <p class="text-sm leading-relaxed">
                     17 Sapele Loop, Kokomlemle, <br>Accra - Ghana.
                 </p>
