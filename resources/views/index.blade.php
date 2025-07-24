@@ -1,5 +1,21 @@
 @extends('layouts.app')
 @section('content')
+    <style>
+        @media (max-width: 768px) {
+            .main-banner {
+                padding: 100px 0px 30px 0px;
+            }
+
+            .main-banner .left-content h2 {
+                font-size: 26px;
+                line-height: 1.3;
+            }
+
+            .about-us {
+                padding: 60px 0px 60px 0px;
+            }
+        }
+    </style>
 
     <!-- HERO SECTION -->
     <div class="main-banner wow fadeIn" id="top" data-wow-duration="1s" data-wow-delay="0.5s">
