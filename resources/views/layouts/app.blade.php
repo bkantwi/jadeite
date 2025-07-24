@@ -43,6 +43,114 @@
     <link rel="stylesheet" href="assets/css/templatemo-space-dynamic.css">
     <link rel="stylesheet" href="assets/css/animated.css">
     <link rel="stylesheet" href="assets/css/owl.css">
+
+    <style>
+        /* Header Container */
+        .site-header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e5e5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Inner Wrapper */
+        .header-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        /* Logo */
+        .site-logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        /* Desktop Navigation */
+        .site-nav {
+            display: none;
+        }
+
+        .nav-list {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-list a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-list a:hover,
+        .nav-list a.active {
+            color: #105e2d;
+        }
+
+        /* Mobile Menu Button */
+        .menu-toggle {
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            color: #222;
+            display: block;
+            cursor: pointer;
+        }
+
+        /* Mobile Dropdown */
+        .mobile-menu {
+            display: none;
+            background-color: #ffffff;
+            border-top: 1px solid #eee;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .mobile-menu ul li {
+            border-bottom: 1px solid #f1f1f1;
+        }
+
+        .mobile-menu ul li a {
+            display: block;
+            padding: 1rem;
+            text-decoration: none;
+            color: #222;
+            transition: background 0.3s;
+        }
+
+        .mobile-menu ul li a:hover,
+        .mobile-menu ul li a.active {
+            background-color: #f9f9f9;
+            color: #105e2d;
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .site-nav {
+                display: block;
+            }
+
+            .menu-toggle {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: none !important;
+            }
+        }
+    </style>
 </head>
 
 <body>
