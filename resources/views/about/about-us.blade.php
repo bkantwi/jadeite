@@ -102,60 +102,92 @@
     }
     /*End of second section*/
 
-    /*Start of third section*/
+    /* Start of enhanced values section */
+    /* Polished Values Section – visually consistent with testimonial block */
     .values-section {
         padding: 100px 0;
-        background-color: #946e22;
+        background-color: #f7f3ed; /* same beige tone as testimonial section */
+        position: relative;
+    }
+
+    .values-section::after {
+        content: '';
+        position: absolute;
+        bottom: -40px;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        background: url('/assets/images/wave-divider.svg') no-repeat bottom center;
+        background-size: cover;
     }
 
     .values-title {
-        font-size: 32px;
-        font-weight: 700;
-        color: #ffffff;
+        font-size: 36px;
+        font-weight: 800;
+        color: #6a4d1f; /* soft brown-gold, consistent with testimonial heading */
+        text-align: center;
+        margin-bottom: 10px;
     }
 
     .values-subtitle {
-        font-size: 16px;
-        color: #eeeeff;
-        max-width: 700px;
-        margin: 0 auto;
+        font-size: 17px;
+        color: #7a6c5f; /* subtle, neutral subtitle tone */
+        max-width: 720px;
+        margin: 0 auto 50px;
+        text-align: center;
     }
 
     .value-card {
-        background-color: #fff;
-        border-radius: 15px;
-        padding: 30px 25px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        background-color: #ffffff;
+        border-radius: 16px;
+        padding: 30px 24px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
         height: 100%;
         text-align: left;
-        transition: all 0.3s ease-in-out;
+        transition: all 0.3s ease;
+        border: none;
     }
 
     .value-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+        transform: translateY(-6px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
     }
 
     .value-card i {
-        font-size: 28px;
+        font-size: 26px;
         color: #105e2d;
-        margin-bottom: 15px;
+        margin-bottom: 14px;
         display: inline-block;
     }
 
     .value-card h5 {
         font-size: 18px;
-        font-weight: 600;
+        font-weight: 700;
         margin-bottom: 10px;
-        color: #222;
+        color: #3b3b3b;
     }
 
     .value-card p {
-        font-size: 15px;
-        color: #555;
+        font-size: 15.5px;
+        color: #5c5c5c;
         line-height: 1.6;
+        margin-bottom: 0;
     }
-    /*End of third section*/
+
+    @media (min-width: 1200px) {
+        .values-title {
+            font-size: 40px;
+        }
+
+        .values-subtitle {
+            font-size: 18px;
+        }
+
+        .value-card p {
+            font-size: 16px;
+        }
+    }
+    /* End of enhanced values section */
 </style>
 
 @section('content')
