@@ -60,39 +60,42 @@
 </div>
 <!-- ***** Preloader End ***** -->
 
-<!-- ***** Header Area Start ***** -->
-<header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s">
+<!-- ***** New Header Start ***** -->
+<header class="site-header">
     <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <nav class="main-nav">
-                    <!-- ***** Logo Start ***** -->
-                    <a href="/" class="logo">
-                        <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC" class="h-14 w-auto mb-4">
-                    </a>
-                    <!-- ***** Logo End ***** -->
-                    <!-- ***** Menu Start ***** -->
-                    <ul class="nav">
-                        <li class="scroll-to-section">
-                            <a href="{{ route('home') }}" class="{{ request()->routeIs('home*') ? 'active' : '' }}">Home</a>
-                        </li>
-                        <li class="scroll-to-section">
-                            <a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a>
-                        </li>
-{{--                        <li class="scroll-to-section"><a href="#blog">Blog</a></li>--}}
-{{--                        <li class="scroll-to-section"><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></li>--}}
-                        <li class="scroll-to-section"><div class="main-red-button"><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></div></li>
-                    </ul>
-                    <a class='menu-trigger'>
-                        <span>Menu</span>
-                    </a>
-                    <!-- ***** Menu End ***** -->
-                </nav>
-            </div>
+        <div class="header-wrapper">
+            <!-- Logo -->
+            <a href="/" class="site-logo">
+                <img src="/assets/images/nav-logo.png" alt="Jadeite Africa LLC">
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="site-nav">
+                <ul class="nav-list">
+                    <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home*') ? 'active' : '' }}">Home</a></li>
+                    <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a></li>
+                    <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Toggle Button -->
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                ☰
+            </button>
         </div>
     </div>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home*') ? 'active' : '' }}">Home</a></li>
+            <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about*') ? 'active' : '' }}">About Us</a></li>
+            <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact*') ? 'active' : '' }}">Contact</a></li>
+        </ul>
+    </div>
 </header>
-<!-- ***** Header Area End ***** -->
+<!-- ***** New Header End ***** -->
+
 
 @yield('content')
 
@@ -159,6 +162,14 @@
 <script src="assets/js/imagesloaded.js"></script>
 <script src="assets/js/templatemo-custom.js"></script>
 <script src="https://cdn.tailwindcss.com"></script>
+<script>
+    const toggleBtn = document.querySelector('.menu-toggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    toggleBtn.addEventListener('click', () => {
+        mobileMenu.style.display = mobileMenu.style.display === 'block' ? 'none' : 'block';
+    });
+</script>
 
 </body>
 </html>
