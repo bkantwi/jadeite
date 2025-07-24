@@ -15,6 +15,11 @@
                 padding: 60px 0px 60px 0px;
             }
         }
+
+        .main-banner {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
     </style>
 
     <!-- HERO SECTION -->
