@@ -7,7 +7,7 @@
             }
 
             .main-banner .left-content h2 {
-                font-size: 26px;
+                font-size: 35px;
                 line-height: 1.3;
             }
 
