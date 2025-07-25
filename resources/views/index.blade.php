@@ -17,7 +17,7 @@
         }
 
         .main-banner {
-            margin-top: 0 !important;
+            margin-top: 30px !important;
             padding-top: 0 !important;
         }
 
