@@ -147,20 +147,9 @@
                             </div>
 {{--                            <div class="col-lg-6">--}}
 {{--                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">--}}
-{{--                                    <div class="icon">--}}
-{{--                                        <img src="assets/images/service-icon-04.png" alt="Project Management Icon">--}}
-{{--                                    </div>--}}
-{{--                                    <div class="right-text">--}}
-{{--                                        <h4>Project Management</h4>--}}
-{{--                                        <p>We oversee construction, renovations, and capital projects from start to finish.</p>--}}
-{{--                                    </div>--}}
+{{--                                    <p></p>--}}
 {{--                                </div>--}}
 {{--                            </div>--}}
-                            <div class="col-lg-6">
-                                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">
-                                    <p></p>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>

@@ -150,6 +150,35 @@
                 display: none !important;
             }
         }
+
+        footer p {
+            margin: 15px 0 25px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        footer p a {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            footer .grid {
+                text-align: left;
+            }
+
+            footer .grid > div {
+                margin-bottom: 20px;
+            }
+
+            footer .grid ul {
+                padding-left: 0;
+            }
+
+            footer .grid img {
+                margin-bottom: 10px;
+            }
+        }
     </style>
 </head>
 
