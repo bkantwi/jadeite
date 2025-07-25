@@ -67,6 +67,20 @@
             font-size: 14px;
             color: #888;
         }
+
+        @media (max-width: 768px) {
+            .about-us .left-image {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .our-services {
+                margin-top: -100px;
+                padding-top: 80px;
+            }
+        }
+
     </style>
 
     <!-- HERO SECTION -->
@@ -82,8 +96,6 @@
                                 <p>At Jadeite Africa, we ensure your buildings run efficiently and effectively. From maintenance and operations to sustainability and project management — we’re your trusted partner in facility solutions.</p>
                                 <form id="search">
                                     <fieldset>
-                                        <!-- The button element is removed. -->
-                                        <!-- The 'main-button' class is applied directly to the anchor tag. -->
                                         <a href="#contact" class="main-button">Get in touch</a>
                                     </fieldset>
                                 </form>
