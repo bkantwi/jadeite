@@ -23,7 +23,7 @@
 
         <nav class="desktop-nav" id="primary-navigation" aria-label="Main navigation">
             <a class="nav-link" href="{{ url('/') }}">Home</a>
-            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="{{ route('about') }}">About</a>
             <a class="nav-link" href="#services">Services</a>
             <a class="nav-link" href="#why-us">Why Jadeite</a>
             <a class="nav-link" href="{{ route('contact') }}">Contact</a>
@@ -156,7 +156,7 @@
                 <nav class="footer-links" aria-label="Footer navigation">
                     <a href="{{ url('/') }}">Home</a>
                     <a href="#services">Our services</a>
-                    <a href="#about">About us</a>
+                    <a href="{{ route('about') }}">About us</a>
                     <a href="#why-us">Why Jadeite</a>
                     <a href="#faq">FAQs</a>
                     <a href="{{ route('contact') }}">Contact</a>

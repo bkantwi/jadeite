@@ -139,3 +139,40 @@ document.addEventListener('DOMContentLoaded', () => {
 
 });
 
+
+document.addEventListener('DOMContentLoaded', () => {
+    'use strict';
+
+    // Enable animation styles only when JavaScript is available.
+    document.documentElement.classList.add('js-enabled');
+
+    // Scroll reveal animations.
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if (!('IntersectionObserver' in window)) {
+        revealElements.forEach((element) => {
+            element.classList.add('is-visible');
+        });
+        return;
+    }
+
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        {
+            threshold: 0.12,
+            rootMargin: '0px 0px -45px 0px'
+        }
+    );
+
+    revealElements.forEach((element) => {
+        revealObserver.observe(element);
+    });
+});
+
