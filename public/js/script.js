@@ -85,3 +85,57 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    // FAQ accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach((item) => {
+        const button = item.querySelector('.faq-question');
+
+        if (!button) return;
+
+        button.addEventListener('click', () => {
+            const isCurrentlyOpen = item.classList.contains('is-open');
+
+            // Close other FAQ items.
+            faqItems.forEach((otherItem) => {
+                otherItem.classList.remove('is-open');
+
+                const otherButton = otherItem.querySelector('.faq-question');
+
+                if (otherButton) {
+                    otherButton.setAttribute('aria-expanded', 'false');
+                }
+            });
+
+            // Toggle the selected item.
+            if (!isCurrentlyOpen) {
+                item.classList.add('is-open');
+                button.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    // Newsletter placeholder handling.
+    // Connect this form to a Laravel endpoint before accepting subscriptions.
+    const newsletterForm = document.querySelector('.newsletter-form');
+
+    if (newsletterForm) {
+        newsletterForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const feedback = newsletterForm.querySelector(
+                '.newsletter-feedback'
+            );
+
+            if (feedback) {
+                feedback.textContent =
+                    'Newsletter subscriptions are not available yet. Please contact us by email.';
+            }
+        });
+    }
+
+});
+

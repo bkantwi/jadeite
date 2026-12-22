@@ -23,7 +23,7 @@
                             <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </a>
-                    <a class="button button-outline" href="#contact">Talk to our team</a>
+                    <a class="button button-outline" href="{{ route('contact') }}">Talk to our team</a>
                 </div>
             </div>
 
@@ -169,7 +169,7 @@
                         </div>
                     </div>
 
-                    <a href="#contact" class="service-link">
+                    <a href="{{ route('contact') }}" class="service-link">
                         Discuss your maintenance needs
                         <span aria-hidden="true">↗</span>
                     </a>
@@ -226,7 +226,7 @@
                         </div>
                     </div>
 
-                    <a href="#contact" class="service-link">
+                    <a href="{{ route('contact') }}" class="service-link">
                         Improve your facility operations
                         <span aria-hidden="true">↗</span>
                     </a>
@@ -284,12 +284,201 @@
                         </div>
                     </div>
 
-                    <a href="#contact" class="service-link">
+                    <a href="{{ route('contact') }}" class="service-link">
                         Explore sustainable solutions
                         <span aria-hidden="true">↗</span>
                     </a>
                 </div>
             </article>
+
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         FREQUENTLY ASKED QUESTIONS
+    ========================================= -->
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+
+            <div class="faq-heading reveal">
+                <div class="faq-eyebrow">
+                    <span></span>
+                    NEED SOME ANSWERS?
+                </div>
+
+                <h2>Frequently asked <span>questions.</span></h2>
+
+                <p>
+                    Find answers to common questions about our services,
+                    our approach and how we can support your facility.
+                </p>
+            </div>
+
+            <div class="faq-grid">
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>What services does Jadeite Africa offer?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            We provide comprehensive facility management
+                            solutions, including building maintenance,
+                            operations management, cleaning, security
+                            coordination, fumigation, environmental hygiene
+                            and sustainability services. Our solutions are
+                            tailored to the needs of each client and facility.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>Which industries do you serve?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            We support a range of sectors, including commercial
+                            offices, industrial facilities, healthcare
+                            establishments, educational institutions,
+                            residential properties and other organisations
+                            that require dependable facility services.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>How can I request your services?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            You can contact our team by telephone or email,
+                            or use the contact form on our website. Share
+                            some information about your facility and the
+                            services you require. Our team can then discuss
+                            your needs and the appropriate next steps.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>Can your services be customised?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Absolutely. We understand that facilities differ
+                            in size, purpose and operational requirements.
+                            We work with clients to develop service
+                            arrangements that address their specific
+                            priorities, schedules and budgets.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>Do you provide ongoing maintenance?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes. Depending on the agreed scope of work,
+                            maintenance can include scheduled preventive
+                            maintenance, routine inspections and corrective
+                            repairs. Our objective is to help clients
+                            maintain reliable building systems and reduce
+                            avoidable disruptions.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>How do you maintain service quality?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            We emphasise professional service delivery,
+                            clear communication, supervision and regular
+                            performance reviews. The specific quality
+                            measures and reporting arrangements can be
+                            agreed with each client based on the services
+                            being provided.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>Does Jadeite Africa offer sustainability services?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes. Our sustainability-related solutions include
+                            environmental hygiene, responsible waste
+                            management, fumigation and practical measures
+                            that support more efficient facility operations.
+                            The available services depend on each client's
+                            requirements.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <button class="faq-question" type="button"
+                            aria-expanded="false">
+                        <span>How can I get a quotation?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Contact us with details about your property,
+                            location and the services you need. Our team
+                            will discuss your requirements and advise on
+                            the information needed to prepare a suitable
+                            proposal or quotation.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="faq-contact reveal">
+                <div>
+                    <span class="faq-contact-label">STILL HAVE QUESTIONS?</span>
+                    <h3>Let's talk about your facility.</h3>
+                    <p>Our team is ready to discuss your facility management needs.</p>
+                </div>
+
+                <a href="{{ route('contact') }}" class="faq-contact-button">
+                    Get in touch
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
 
         </div>
     </section>
