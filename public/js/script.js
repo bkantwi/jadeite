@@ -176,3 +176,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+
+document.addEventListener('DOMContentLoaded', () => {
+    const contactForm = document.getElementById('contactForm');
+    const submitButton = document.getElementById('contactSubmit');
+
+    if (!contactForm || !submitButton) return;
+
+    contactForm.addEventListener('submit', () => {
+        if (!contactForm.checkValidity()) return;
+
+        submitButton.disabled = true;
+        submitButton.querySelector('span').textContent = 'Sending...';
+    });
+});
+
